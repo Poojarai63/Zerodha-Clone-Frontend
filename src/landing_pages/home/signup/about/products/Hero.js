@@ -1,8 +1,10 @@
 import React from 'react';
- 
+
 function Hero() {
     return ( 
-        <h1>Hero</h1>
+        <div>
+            <h1>Hello</h1>
+        </div>
      );
 }
 

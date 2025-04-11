@@ -1,7 +1,10 @@
 import React from 'react';
 
 function ProductPage() {
-    <h1>Hello</h1>
+    return(
+        <h1>ProductPage</h1>
+    );
+    
 }
 
 export default ProductPage;
