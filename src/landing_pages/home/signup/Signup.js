@@ -1,9 +1,12 @@
-import React from 'react';
 
-function Signup() {
+ import React from 'react';
+
+ function Signup() {
     return ( 
-        <h1>Signup</h1>
+        <div>
+            <h1>Sign Up</h1>
+        </div>
      );
-}
-
-export default Signup;
+ }
+ 
+ export default Signup;
